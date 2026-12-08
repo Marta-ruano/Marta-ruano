@@ -1,4 +1,4 @@
-# Marta Ruano Jimenéz
+# Marta Ruano Jiménez
 
 **Data & Systems Engineering · ETSIT-UPM**
 

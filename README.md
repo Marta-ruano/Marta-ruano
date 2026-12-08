@@ -16,6 +16,7 @@ This is where I share my projects, explore new technologies and put what I learn
 
 ## Technologies & Tools
 
-[![My Skills](https://skillicons.dev/icons?i=python,mysql,mongodb,sklearn,docker,kubernetes,flask,git,github,vscode&theme=light&perline=10)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=python,mysql,mongodb,sklearn,docker,kubernetes,flask,anaconda&theme=light&perline=8)](https://skillicons.dev)
+
 
 ---

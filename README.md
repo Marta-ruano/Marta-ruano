@@ -25,5 +25,3 @@ This is where I share what I build, what I explore and what I learn along the wa
 | **Development Tools** | `Git` · `GitHub` · `Jupyter Notebook` · `VS Code` |
 
 ---
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-D4E5F7?style=flat-square&logo=linkedin&logoColor=365C80)](https://www.linkedin.com/in/marta-ruano-jimenez/)

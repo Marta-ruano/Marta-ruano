@@ -18,11 +18,14 @@ This is where I share my projects, experiment with new technologies and put what
 
 | Area | Technologies |
 | :--- | :--- |
-| ![Programming & Databases](https://img.shields.io/badge/Programming%20%26%20Databases-D4E5F7?style=flat-square) | `Python` · `SQL` · `MongoDB` · `MySQL` |
-| ![Data Engineering & Analytics](https://img.shields.io/badge/Data%20Engineering%20%26%20Analytics-D4E5F7?style=flat-square) | `Pandas` · `NumPy` · `Matplotlib` · `Seaborn` |
-| ![Machine Learning & AI](https://img.shields.io/badge/Machine%20Learning%20%26%20AI-F7D5E3?style=flat-square) | `Scikit-learn` · `Predictive Modelling` · `LLMs` · `Groq API` |
-| ![Cloud & Backend](https://img.shields.io/badge/Cloud%20%26%20Backend-E5DAF5?style=flat-square) | `Docker` · `Kubernetes` · `Flask` · `REST APIs` |
-| ![Development Tools](https://img.shields.io/badge/Development%20Tools-E5DAF5?style=flat-square) | `Git` · `GitHub` · `Anaconda` · `Jupyter Notebook` · `VS Code` |
+| Area | Technologies |
+| :--- | :--- |
+| **Programming & Databases** | `Python` · `SQL` · `MongoDB` · `MySQL` |
+| **Data Engineering & Analytics** | `Pandas` · `NumPy` · `Matplotlib` · `Seaborn` |
+| **Machine Learning & AI** | `Scikit-learn` · `Predictive Modelling` · `LLMs` · `Groq API` |
+| **Cloud & Backend** | `Docker` · `Kubernetes` · `Flask` · `REST APIs` |
+| **Development Tools** | `Git` · `GitHub` · `Anaconda` · `Jupyter Notebook` · `VS Code` |
+
 
 <br>
 

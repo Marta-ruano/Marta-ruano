@@ -18,13 +18,12 @@ This is where I share my projects, experiment with new technologies and put what
 
 | Area | Technologies |
 | :--- | :--- |
-| Area | Technologies |
-| :--- | :--- |
 | **Programming & Databases** | `Python` · `SQL` · `MongoDB` · `MySQL` |
 | **Data Engineering & Analytics** | `Pandas` · `NumPy` · `Matplotlib` · `Seaborn` |
 | **Machine Learning & AI** | `Scikit-learn` · `Predictive Modelling` · `LLMs` · `Groq API` |
 | **Cloud & Backend** | `Docker` · `Kubernetes` · `Flask` · `REST APIs` |
 | **Development Tools** | `Git` · `GitHub` · `Anaconda` · `Jupyter Notebook` · `VS Code` |
+
 
 
 <br>
